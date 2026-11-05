@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 output/**/*.png
 social-preview.png
+scripts/
